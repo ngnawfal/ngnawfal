@@ -4,7 +4,7 @@
   <a href="https://nawf.dev">nawf.dev</a> ·
   <a href="https://nawf.dev/projects">Projects</a> ·
   <a href="https://nawf.dev/blog">Blog</a> ·
-  <a href="mailto:nawfal@nawf.dev">nawfal@nawf.dev</a>
+  <a href="mailto:kaysannt1223@gmail.com">kaysannt1223@gmail.com</a>
   &nbsp;&nbsp;<img src="https://nawf.dev/gh/views.svg" alt="Profile views" height="20" align="top" />
 </p>
 
@@ -14,7 +14,7 @@ Software engineer building full-stack products end to end: frontend, backend, in
 
 Most of the work sits where **product engineering** meets **systems thinking**: booking engines with real-time room state, POS systems that survive flaky networks, homelab infrastructure that heals itself, and bots that run unattended for months. The common thread is shipping things that work in production, not just in a demo.
 
-Third-semester Informatics Engineering student at Universitas Muria Kudus. **Open to** internships and part-time developer roles. [Download my CV](https://nawf.dev/Kaysan-Nawfal-Rafi-CV.pdf).
+Third-semester Informatics Engineering student at Universitas Muria Kudus. **Open to** internships and part-time developer roles. [Download my CV](https://nawf.dev/Kaysan-Nawfal-Rafi-CV.pdf?v=2).
 
 ## Stack
 
